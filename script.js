@@ -129,14 +129,67 @@ backToTop.addEventListener("click", () => {
 // 5. CONTACT FORM - TEMPORARY STATUS
 // =====================================
 
+
+// =====================================
+// 5. CONTACT FORM - WEB3FORMS EMAIL
+// =====================================
+
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
-contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
+if (contactForm && formStatus) {
+    contactForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
 
-    formStatus.textContent =
-        "Thank you! Email notification setup is still pending.";
+        const submitButton = contactForm.querySelector(
+            'button[type="submit"]'
+        );
 
-    contactForm.reset();
-});
+        const originalText = submitButton.textContent;
+
+        submitButton.disabled = true;
+        submitButton.textContent = "Sending...";
+
+        formStatus.textContent = "Sending your message...";
+
+        try {
+            const formData = new FormData(contactForm);
+
+            formData.append(
+                "access_key",
+                "d9ac27fe-2d0c-4718-979d-ca315ce3e791"
+            );
+
+            formData.append("from_name", "Portfolio Contact Form");
+
+            const response = await fetch(
+                "https://api.web3forms.com/submit",
+                {
+                    method: "POST",
+                    body: formData
+                }
+            );
+
+            const result = await response.json();
+
+            if (result.success) {
+                formStatus.textContent =
+                    "Thank you! Your message has been sent successfully.";
+
+                contactForm.reset();
+            } else {
+                throw new Error(result.message);
+            }
+
+        } catch (error) {
+            formStatus.textContent =
+                "Message could not be sent. Please try again.";
+
+            console.error(error);
+
+        } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = originalText;
+        }
+    });
+}
