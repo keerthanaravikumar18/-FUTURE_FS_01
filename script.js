@@ -21,7 +21,7 @@ themeToggle.addEventListener("click", () => {
 
     localStorage.setItem(
         "portfolio-theme",
-        isLight ? "light" : "dark"
+        isLight ? "light" : "dark" 
     );
 });
 
