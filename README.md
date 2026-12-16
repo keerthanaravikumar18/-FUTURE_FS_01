@@ -1,50 +1,54 @@
-. Personal Portfolio Website — Keerthana R.
+# Personal Portfolio Website — Keerthana R.
 
 > **Live Demo:** [Explore My Portfolio](https://keerthanaravikumar18.github.io/-FUTURE_FS_01/)
 
-A modern, responsive, and interactive personal portfolio website built using **HTML5, CSS3, and Vanilla JavaScript**. This portfolio represents my learning journey as a B.Tech Information Technology student, highlighting my technical interests, academic background, projects, and certifications.
+A modern, responsive, and interactive personal portfolio website built using **HTML5, CSS3, and Vanilla JavaScript**. This portfolio showcases my learning journey as a B.Tech Information Technology student, highlighting my academic background, technical skills, projects, and certifications.
 
 Developed as part of the **Future Interns – Full Stack Web Development Internship (Task 1)**.
 
 ---
 
-. Features
+## Features
 
-- **Modern Portfolio Design:** A clean, visually engaging interface with a dark navy and purple glassmorphism-inspired theme.
+- **Modern Portfolio Design:** Clean and visually engaging interface with a dark navy and purple glassmorphism-inspired theme.
 - **Dark / Light Theme Toggle:** Switch between dark and light viewing modes.
-- **Interactive Typewriter Animation:** Dynamic text animation to introduce my professional interests.
-- **Responsive Navigation:** Sticky navigation bar with active-section highlighting and a mobile-friendly hamburger menu.
-- **About Me Section:** A brief introduction to my academic background and interests.
+- **Interactive Typewriter Animation:** Dynamic text animation introducing my professional interests.
+- **Responsive Navigation:** Sticky navigation bar with a mobile-friendly hamburger menu.
+- **About Me Section:** Introduction to my academic background and interests.
 - **Education & Skills:** Dedicated sections highlighting my education and technical skills.
-- **Animated Skill Indicators:** Visual skill bars with scroll-triggered reveal effects.
-- **Projects Showcase:** Highlights my academic and personal development projects.
-- **Certifications Section:** Displays certificates with links to view the respective documents.
-- **Interactive Contact Section:** A contact form with client-side interaction and feedback.
-- **Scroll Animations:** Smooth reveal effects and a scroll-to-top feature.
+- **Projects Showcase:** Displays my academic and personal development projects.
+- **Certifications Section:** Showcases certifications with links to the respective documents.
+- **Contact Form with Email Notifications:** Integrated with **Web3Forms API** to receive contact form submissions through email.
+- **Form Submission Feedback:** Displays sending, success, and error messages during form submission.
+- **Scroll-to-Top Feature:** Allows visitors to quickly return to the top of the page.
 - **Responsive Layout:** Designed to work across desktop, tablet, and mobile screens.
 
 ---
 
-. Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Semantic website structure |
 | CSS3 | Styling, layouts, animations, and responsive design |
 | JavaScript | Interactive functionality and dynamic effects |
+| Web3Forms API | Contact form email notifications |
 
-**Core Concepts Implemented:**
+### Core Concepts Implemented
+
 - DOM Manipulation
 - Event Handling
-- CSS Flexbox & Grid
+- CSS Flexbox and Grid
 - Responsive Media Queries
-- Intersection Observer
 - Theme Switching
 - Mobile Navigation
+- Form Validation and Submission Handling
+- Asynchronous JavaScript (Fetch API)
+- API Integration
 
 ---
 
-. 📂 Project Structure
+## Project Structure
 
 ```text
 FUTURE_FS_01/
@@ -62,14 +66,14 @@ FUTURE_FS_01/
 
 ---
 
-. Getting Started
+## Getting Started
 
 You can run this project locally by following these steps.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/keerthanaravikumar18/FUTURE_FS_01.git
+git clone https://github.com/keerthanaravikumar18/-FUTURE_FS_01.git
 ```
 
 ### 2. Open the Project
@@ -77,7 +81,7 @@ git clone https://github.com/keerthanaravikumar18/FUTURE_FS_01.git
 Navigate to the project directory:
 
 ```bash
-cd FUTURE_FS_01
+cd -FUTURE_FS_01
 ```
 
 ### 3. Run the Website
@@ -88,24 +92,36 @@ No additional package installation or build process is required.
 
 ---
 
-. Live Preview
+## Contact Form – Email Integration
 
-Experience the deployed portfolio here:
+The portfolio contact form is integrated with **Web3Forms**.
 
-**[Visit My Personal Portfolio](https://keerthanaravikumar18.github.io/-FUTURE_FS_01/)**
+- Visitors can submit their name, email address, subject, and message.
+- Form submissions are processed using the Web3Forms API.
+- Email notifications are delivered to the configured recipient email address.
+- Submission status messages provide feedback to visitors.
+- The form resets after a successful submission.
 
 ---
 
-. Internship Details
+## Live Preview
+
+Experience the deployed portfolio here:
+
+[**Visit My Personal Portfolio**](https://keerthanaravikumar18.github.io/-FUTURE_FS_01/)
+
+---
+
+## Internship Details
 
 - **Organization:** Future Interns
 - **Domain:** Full Stack Web Development
 - **Task:** Task 1 – Personal Professional Portfolio Website
-- **Technologies:** HTML, CSS, JavaScript
+- **Technologies:** HTML5, CSS3, JavaScript
 
 ---
 
-. About the Developer
+## About the Developer
 
 **Keerthana R.**
 
@@ -121,4 +137,4 @@ I am an aspiring developer interested in exploring web technologies, building cr
 
 ---
 
-.*Thank you for visiting my portfolio repository! I'm always learning, exploring, and building something new.*
+*Thank you for visiting my portfolio repository! I'm always learning, exploring, and building something new.*
